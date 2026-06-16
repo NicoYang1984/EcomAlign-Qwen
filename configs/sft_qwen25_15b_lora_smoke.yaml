@@ -1,0 +1,45 @@
+stage: sft
+do_train: true
+model_name_or_path: Qwen/Qwen2.5-1.5B-Instruct
+template: qwen
+trust_remote_code: true
+
+dataset: ecom_sft
+dataset_dir: ./data/processed
+cutoff_len: 1024
+max_samples: 32
+overwrite_cache: true
+preprocessing_num_workers: 1
+
+finetuning_type: lora
+lora_target: all
+lora_rank: 8
+lora_alpha: 16
+lora_dropout: 0.05
+
+output_dir: ./saves/qwen25_15b_ecom_sft_smoke
+overwrite_output_dir: true
+save_only_model: true
+plot_loss: false
+
+per_device_train_batch_size: 1
+gradient_accumulation_steps: 1
+learning_rate: 5.0e-5
+num_train_epochs: 0.05
+max_steps: 2
+lr_scheduler_type: cosine
+warmup_ratio: 0.0
+weight_decay: 0.0
+max_grad_norm: 1.0
+
+val_size: 0.0
+logging_steps: 1
+save_steps: 2
+save_total_limit: 1
+
+bf16: true
+fp16: false
+tf32: true
+report_to: none
+seed: 42
+

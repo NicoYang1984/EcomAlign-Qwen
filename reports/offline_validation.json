@@ -1,0 +1,397 @@
+{
+  "ok": true,
+  "total_checks": 76,
+  "failed_checks": [],
+  "groups": {
+    "required_files": [
+      {
+        "name": "README.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "requirements.txt",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/dataset_info.json",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/sft_qwen25_7b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/sft_qwen25_3b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/sft_qwen25_15b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/dpo_qwen25_7b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/dpo_qwen25_3b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/dpo_qwen25_15b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/orpo_qwen25_7b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/orpo_qwen25_3b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/orpo_qwen25_15b_lora.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/infer_base.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "configs/infer_sft.yaml",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "data/raw/seed_tasks.json",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "data/processed/ecom_sft_train.json",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "data/processed/ecom_sft_eval.json",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "data/processed/ecom_pref_train.json",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "data/processed/ecom_pref_eval.json",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "data/processed/eval_set.jsonl",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "data/processed/dataset_info.json",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/00_check_env.sh",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/01_prepare_data.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/02_register_dataset.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/03_train_sft.sh",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/04_train_dpo.sh",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/04_train_orpo.sh",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/05_eval_models.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/06_serve_vllm.sh",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/07_serve_sglang.sh",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/08_benchmark_serving.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/09_collect_report.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/10_smoke_test_when_gpu_ready.sh",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/11_offline_validate.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/12_run_pipeline.sh",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/13_runtime_status.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/14_validate_configs.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/15_framework_check.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "scripts/16_make_runtime_config.py",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "docs/gpu_runbook.md",
+        "ok": true,
+        "detail": "exists"
+      }
+    ],
+    "executable_bits": [
+      {
+        "name": "scripts/00_check_env.sh",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/01_prepare_data.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/02_register_dataset.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/03_train_sft.sh",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/04_train_dpo.sh",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/04_train_orpo.sh",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/05_eval_models.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/06_serve_vllm.sh",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/07_serve_sglang.sh",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/08_benchmark_serving.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/09_collect_report.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/10_smoke_test_when_gpu_ready.sh",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/11_offline_validate.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/12_run_pipeline.sh",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/13_runtime_status.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/14_validate_configs.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/15_framework_check.py",
+        "ok": true,
+        "detail": "executable"
+      },
+      {
+        "name": "scripts/16_make_runtime_config.py",
+        "ok": true,
+        "detail": "executable"
+      }
+    ],
+    "data": [
+      {
+        "name": "ecom_sft_train.json",
+        "ok": true,
+        "detail": "count=1080 expected=1080 keys_ok=True"
+      },
+      {
+        "name": "ecom_sft_eval.json",
+        "ok": true,
+        "detail": "count=120 expected=120 keys_ok=True"
+      },
+      {
+        "name": "ecom_pref_train.json",
+        "ok": true,
+        "detail": "count=360 expected=360 keys_ok=True"
+      },
+      {
+        "name": "ecom_pref_eval.json",
+        "ok": true,
+        "detail": "count=40 expected=40 keys_ok=True"
+      },
+      {
+        "name": "eval_set.jsonl",
+        "ok": true,
+        "detail": "count=200 expected=200 keys_ok=True"
+      }
+    ],
+    "dataset_info": [
+      {
+        "name": "dataset_info.ecom_sft",
+        "ok": true,
+        "detail": "file_name=ecom_sft_train.json"
+      },
+      {
+        "name": "dataset_info.ecom_pref",
+        "ok": true,
+        "detail": "file_name=ecom_pref_train.json"
+      }
+    ],
+    "reports": [
+      {
+        "name": "reports/env.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/smoke_test.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/train_sft_log.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/train_dpo_log.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/train_orpo_log.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/eval_summary.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/serving_benchmark.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/failure_cases.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/final_report.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/resume_bullets.md",
+        "ok": true,
+        "detail": "exists"
+      },
+      {
+        "name": "reports/interview_qa.md",
+        "ok": true,
+        "detail": "exists"
+      }
+    ]
+  }
+}

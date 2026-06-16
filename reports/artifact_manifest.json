@@ -1,0 +1,135 @@
+[
+  {
+    "path": "reports/env.md",
+    "exists": true,
+    "bytes": 2491,
+    "required": true,
+    "note": "Environment and dependency status."
+  },
+  {
+    "path": "reports/smoke_test.md",
+    "exists": true,
+    "bytes": 25432,
+    "required": true,
+    "note": "Runtime smoke test log; currently deferred if GPU is unavailable."
+  },
+  {
+    "path": "reports/train_sft_log.md",
+    "exists": true,
+    "bytes": 5623,
+    "required": true,
+    "note": "SFT training log or not-run reason."
+  },
+  {
+    "path": "reports/train_dpo_log.md",
+    "exists": true,
+    "bytes": 7588,
+    "required": false,
+    "note": "DPO training log or fallback reason."
+  },
+  {
+    "path": "reports/train_orpo_log.md",
+    "exists": true,
+    "bytes": 1803,
+    "required": false,
+    "note": "ORPO fallback training log or not-run reason."
+  },
+  {
+    "path": "reports/eval_results.jsonl",
+    "exists": true,
+    "bytes": 120003,
+    "required": false,
+    "note": "Aggregated real eval outputs; created after eval_*.jsonl exists."
+  },
+  {
+    "path": "reports/framework_check.md",
+    "exists": true,
+    "bytes": 396,
+    "required": true,
+    "note": "Reference-backed eval/metric plumbing check; not a real model metric."
+  },
+  {
+    "path": "reports/framework_check.json",
+    "exists": true,
+    "bytes": 529,
+    "required": true,
+    "note": "Machine-readable framework check."
+  },
+  {
+    "path": "reports/eval_summary.md",
+    "exists": true,
+    "bytes": 616,
+    "required": true,
+    "note": "Evaluation summary; real metrics only after runtime eval."
+  },
+  {
+    "path": "reports/serving_benchmark.json",
+    "exists": true,
+    "bytes": 420,
+    "required": false,
+    "note": "Serving benchmark JSON from real endpoint."
+  },
+  {
+    "path": "reports/serving_benchmark.md",
+    "exists": true,
+    "bytes": 261,
+    "required": true,
+    "note": "Serving benchmark markdown summary or not-run reason."
+  },
+  {
+    "path": "reports/failure_cases.md",
+    "exists": true,
+    "bytes": 2484,
+    "required": true,
+    "note": "Failure cases from real eval if available."
+  },
+  {
+    "path": "reports/runtime_status.md",
+    "exists": true,
+    "bytes": 1391,
+    "required": true,
+    "note": "Runtime gate audit."
+  },
+  {
+    "path": "reports/config_validation.md",
+    "exists": true,
+    "bytes": 8177,
+    "required": true,
+    "note": "YAML/JSON training config validation."
+  },
+  {
+    "path": "reports/config_validation.json",
+    "exists": true,
+    "bytes": 13080,
+    "required": true,
+    "note": "Machine-readable config validation."
+  },
+  {
+    "path": "reports/offline_validation.md",
+    "exists": true,
+    "bytes": 4699,
+    "required": true,
+    "note": "No-GPU framework validation."
+  },
+  {
+    "path": "reports/final_report.md",
+    "exists": true,
+    "bytes": 36826,
+    "required": true,
+    "note": "Collected project report."
+  },
+  {
+    "path": "reports/resume_bullets.md",
+    "exists": true,
+    "bytes": 490,
+    "required": true,
+    "note": "Resume bullets with no fabricated metrics."
+  },
+  {
+    "path": "reports/interview_qa.md",
+    "exists": true,
+    "bytes": 554,
+    "required": true,
+    "note": "Interview preparation notes."
+  }
+]

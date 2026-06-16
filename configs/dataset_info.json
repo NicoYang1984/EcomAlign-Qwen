@@ -1,0 +1,21 @@
+{
+  "ecom_sft": {
+    "file_name": "ecom_sft_train.json",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    }
+  },
+  "ecom_pref": {
+    "file_name": "ecom_pref_train.json",
+    "ranking": true,
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "chosen": "chosen",
+      "rejected": "rejected"
+    }
+  }
+}
+

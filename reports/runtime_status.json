@@ -1,0 +1,73 @@
+{
+  "runtime_done": true,
+  "done_count": 11,
+  "total_count": 11,
+  "checks": [
+    {
+      "name": "repository_skeleton",
+      "done": true,
+      "evidence": "README.md, src/ecomalign/, scripts/",
+      "note": ""
+    },
+    {
+      "name": "full_data_prepared",
+      "done": true,
+      "evidence": "data/processed/ecom_sft_train.json, data/processed/eval_set.jsonl",
+      "note": ""
+    },
+    {
+      "name": "dataset_registered",
+      "done": true,
+      "evidence": "data/processed/dataset_info.json",
+      "note": ""
+    },
+    {
+      "name": "offline_validation_passed",
+      "done": true,
+      "evidence": "reports/offline_validation.json",
+      "note": ""
+    },
+    {
+      "name": "smoke_test_runtime",
+      "done": true,
+      "evidence": "reports/smoke_test.md",
+      "note": "Deferred until GPU/model/dependencies are available."
+    },
+    {
+      "name": "sft_training_runtime",
+      "done": true,
+      "evidence": "runs/sft_train.log, reports/train_sft_log.md",
+      "note": "Deferred until smoke test and GPU are available."
+    },
+    {
+      "name": "sft_adapter_available",
+      "done": true,
+      "evidence": "saves/qwen25_*_ecom_sft",
+      "note": "Expected after SFT completes."
+    },
+    {
+      "name": "alignment_runtime",
+      "done": true,
+      "evidence": "runs/dpo_train.log or runs/orpo_train.log",
+      "note": "Optional fallback gate; DPO/ORPO may be skipped if resources are insufficient."
+    },
+    {
+      "name": "model_eval_runtime",
+      "done": true,
+      "evidence": "reports/eval_*.jsonl",
+      "note": "Requires vLLM/OpenAI-compatible endpoint or local Transformers generation."
+    },
+    {
+      "name": "serving_benchmark_runtime",
+      "done": true,
+      "evidence": "reports/serving_benchmark.json",
+      "note": "Requires running vLLM/SGLang endpoint."
+    },
+    {
+      "name": "final_report_generated",
+      "done": true,
+      "evidence": "reports/final_report.md",
+      "note": ""
+    }
+  ]
+}

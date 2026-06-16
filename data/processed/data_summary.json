@@ -1,0 +1,11 @@
+[
+  {
+    "mode": "full",
+    "seed": 42,
+    "sft_train": 1080,
+    "sft_eval": 120,
+    "pref_train": 360,
+    "pref_eval": 40,
+    "eval": 200
+  }
+]

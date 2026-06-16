@@ -1,0 +1,23 @@
+[
+  {
+    "task_type": "attribute_extraction",
+    "instruction": "从商品标题、详情和评论中抽取结构化属性。",
+    "risk_tags": ["hallucination", "schema"]
+  },
+  {
+    "task_type": "purchase_reasoning",
+    "instruction": "根据预算、场景和限制条件在多个商品中推荐更合适的选项。",
+    "risk_tags": ["constraint", "evidence"]
+  },
+  {
+    "task_type": "customer_service",
+    "instruction": "在多轮售前/售后对话中给出可执行客服答复。",
+    "risk_tags": ["policy", "consistency"]
+  },
+  {
+    "task_type": "cross_lingual_context",
+    "instruction": "结合中文需求和英文参数/评论输出中文结构化结论。",
+    "risk_tags": ["translation", "long_context"]
+  }
+]
+

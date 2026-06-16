@@ -1,0 +1,492 @@
+{
+  "ok": true,
+  "total_checks": 97,
+  "failed_checks": [],
+  "checks": [
+    {
+      "name": "configs/dataset_info.json:ecom_sft",
+      "ok": true,
+      "detail": "SFT file_name"
+    },
+    {
+      "name": "configs/dataset_info.json:ecom_pref",
+      "ok": true,
+      "detail": "preference file_name and ranking"
+    },
+    {
+      "name": "data/processed/dataset_info.json:ecom_sft",
+      "ok": true,
+      "detail": "SFT file_name"
+    },
+    {
+      "name": "data/processed/dataset_info.json:ecom_pref",
+      "ok": true,
+      "detail": "preference file_name and ranking"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=sft expected=sft"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_7b_ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=sft expected=sft"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-3B-Instruct"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_3b_ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=sft expected=sft"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-1.5B-Instruct"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_15b_ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora_smoke.yaml:stage",
+      "ok": true,
+      "detail": "stage=sft expected=sft"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora_smoke.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora_smoke.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora_smoke.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora_smoke.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora_smoke.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_7b_ecom_sft_smoke"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora_smoke.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_7b_lora_smoke.yaml:smoke_limits",
+      "ok": true,
+      "detail": "max_samples=32 max_steps=2"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora_smoke.yaml:stage",
+      "ok": true,
+      "detail": "stage=sft expected=sft"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora_smoke.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-3B-Instruct"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora_smoke.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora_smoke.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora_smoke.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora_smoke.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_3b_ecom_sft_smoke"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora_smoke.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_3b_lora_smoke.yaml:smoke_limits",
+      "ok": true,
+      "detail": "max_samples=32 max_steps=2"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora_smoke.yaml:stage",
+      "ok": true,
+      "detail": "stage=sft expected=sft"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora_smoke.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-1.5B-Instruct"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora_smoke.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora_smoke.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora_smoke.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora_smoke.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_15b_ecom_sft_smoke"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora_smoke.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_sft"
+    },
+    {
+      "name": "configs/sft_qwen25_15b_lora_smoke.yaml:smoke_limits",
+      "ok": true,
+      "detail": "max_samples=32 max_steps=2"
+    },
+    {
+      "name": "configs/dpo_qwen25_7b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=dpo expected=dpo"
+    },
+    {
+      "name": "configs/dpo_qwen25_7b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "name": "configs/dpo_qwen25_7b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/dpo_qwen25_7b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/dpo_qwen25_7b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/dpo_qwen25_7b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_7b_ecom_dpo"
+    },
+    {
+      "name": "configs/dpo_qwen25_7b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_pref"
+    },
+    {
+      "name": "configs/dpo_qwen25_7b_lora.yaml:adapter",
+      "ok": true,
+      "detail": "adapter=./saves/qwen25_7b_ecom_sft"
+    },
+    {
+      "name": "configs/dpo_qwen25_3b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=dpo expected=dpo"
+    },
+    {
+      "name": "configs/dpo_qwen25_3b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-3B-Instruct"
+    },
+    {
+      "name": "configs/dpo_qwen25_3b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/dpo_qwen25_3b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/dpo_qwen25_3b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/dpo_qwen25_3b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_3b_ecom_dpo"
+    },
+    {
+      "name": "configs/dpo_qwen25_3b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_pref"
+    },
+    {
+      "name": "configs/dpo_qwen25_3b_lora.yaml:adapter",
+      "ok": true,
+      "detail": "adapter=./saves/qwen25_3b_ecom_sft"
+    },
+    {
+      "name": "configs/dpo_qwen25_15b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=dpo expected=dpo"
+    },
+    {
+      "name": "configs/dpo_qwen25_15b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-1.5B-Instruct"
+    },
+    {
+      "name": "configs/dpo_qwen25_15b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/dpo_qwen25_15b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/dpo_qwen25_15b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/dpo_qwen25_15b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_15b_ecom_dpo"
+    },
+    {
+      "name": "configs/dpo_qwen25_15b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_pref"
+    },
+    {
+      "name": "configs/dpo_qwen25_15b_lora.yaml:adapter",
+      "ok": true,
+      "detail": "adapter=./saves/qwen25_15b_ecom_sft"
+    },
+    {
+      "name": "configs/orpo_qwen25_7b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=orpo expected=orpo"
+    },
+    {
+      "name": "configs/orpo_qwen25_7b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "name": "configs/orpo_qwen25_7b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/orpo_qwen25_7b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/orpo_qwen25_7b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/orpo_qwen25_7b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_7b_ecom_orpo"
+    },
+    {
+      "name": "configs/orpo_qwen25_7b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_pref"
+    },
+    {
+      "name": "configs/orpo_qwen25_7b_lora.yaml:adapter",
+      "ok": true,
+      "detail": "adapter=./saves/qwen25_7b_ecom_sft"
+    },
+    {
+      "name": "configs/orpo_qwen25_3b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=orpo expected=orpo"
+    },
+    {
+      "name": "configs/orpo_qwen25_3b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-3B-Instruct"
+    },
+    {
+      "name": "configs/orpo_qwen25_3b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/orpo_qwen25_3b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/orpo_qwen25_3b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/orpo_qwen25_3b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_3b_ecom_orpo"
+    },
+    {
+      "name": "configs/orpo_qwen25_3b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_pref"
+    },
+    {
+      "name": "configs/orpo_qwen25_3b_lora.yaml:adapter",
+      "ok": true,
+      "detail": "adapter=./saves/qwen25_3b_ecom_sft"
+    },
+    {
+      "name": "configs/orpo_qwen25_15b_lora.yaml:stage",
+      "ok": true,
+      "detail": "stage=orpo expected=orpo"
+    },
+    {
+      "name": "configs/orpo_qwen25_15b_lora.yaml:model",
+      "ok": true,
+      "detail": "model=Qwen/Qwen2.5-1.5B-Instruct"
+    },
+    {
+      "name": "configs/orpo_qwen25_15b_lora.yaml:dataset_dir",
+      "ok": true,
+      "detail": "dataset_dir=./data/processed"
+    },
+    {
+      "name": "configs/orpo_qwen25_15b_lora.yaml:template",
+      "ok": true,
+      "detail": "template=qwen"
+    },
+    {
+      "name": "configs/orpo_qwen25_15b_lora.yaml:lora",
+      "ok": true,
+      "detail": "LoRA fields present"
+    },
+    {
+      "name": "configs/orpo_qwen25_15b_lora.yaml:output_dir",
+      "ok": true,
+      "detail": "output_dir=./saves/qwen25_15b_ecom_orpo"
+    },
+    {
+      "name": "configs/orpo_qwen25_15b_lora.yaml:dataset",
+      "ok": true,
+      "detail": "dataset=ecom_pref"
+    },
+    {
+      "name": "configs/orpo_qwen25_15b_lora.yaml:adapter",
+      "ok": true,
+      "detail": "adapter=./saves/qwen25_15b_ecom_sft"
+    }
+  ]
+}

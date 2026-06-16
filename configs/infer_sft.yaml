@@ -1,0 +1,5 @@
+model_name_or_path: Qwen/Qwen2.5-7B-Instruct
+adapter_name_or_path: ./saves/qwen25_7b_ecom_sft
+template: qwen
+trust_remote_code: true
+
